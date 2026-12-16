@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">ELARVION</title>
-  <desc id="desc">Security checking. Systems audit. Ethical hacking labs.</desc>
+  <desc id="desc">Exploring technology. Understanding systems. Building with purpose. Defensive and offensive cybersecurity, security checking, systems audit and ethical hacking.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#101318"/>
@@ -22,6 +22,6 @@
   </g>
   <text x="250" y="145" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="600" letter-spacing="10" fill="#e7e9ef">ELARVION</text>
   <line x1="254" y1="172" x2="340" y2="172" stroke="#c6a15b" stroke-width="2"/>
-  <text x="252" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="1" fill="#b8bcc9">Security checking. Systems audit. Ethical hacking labs.</text>
-  <text x="252" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#8f96a8">SURICATA  ·  KALI LINUX  ·  NMAP  ·  NETWORK DEFENCE  ·  PYTHON</text>
+  <text x="252" y="208" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="1" fill="#b8bcc9">Exploring technology. Understanding systems. Building with purpose.</text>
+  <text x="252" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" letter-spacing="0.5" fill="#9aa1b5">Defensive &amp; offensive cybersecurity  ·  Security checking  ·  Systems audit  ·  Ethical hacking</text>
 </svg>
