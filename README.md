@@ -34,7 +34,7 @@ Listing a domain does not mean it is mastered.
 
 ## Projects and practical work
 
-### [Suricata Network Defence Labs](https://github.com/cyberknight2479-coder/suricata-network-defence-labs)
+### [Suricata Network Defence Labs](https://github.com/elarvion-sec/suricata-network-defence-labs)
 
 Five connected labs in an isolated virtual network: IDS deployment, custom rules, network segmentation, evasion testing and local SOC-style triage.
 
