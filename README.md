@@ -1,14 +1,14 @@
-![ELARVION — Exploring technology. Understanding systems. Building with purpose.](./banner.svg)
+![ELARVION — Security checking. Systems audit. Ethical hacking labs.](./banner.svg)
 
 # ELARVION
 
-**Exploring technology. Understanding systems. Building with purpose.**
+**Security checking. Systems audit. Ethical hacking labs.**
 
-A multidisciplinary technology learner focused on cybersecurity, networking, operating systems, Python and AI-assisted building — and on proving what a system does, rather than merely claiming it works.
+A cybersecurity learner focused on ethical hacking, security checking, systems audit in authorised labs, network defence and Linux — and on proving what a system does, rather than merely claiming it works.
 
 ## About
 
-I am developing practical skills across cybersecurity, networking, Linux and Windows systems, Python and AI-assisted development. My approach is to build small, test in controlled labs, document the evidence and state the limits plainly.
+I am developing practical skills in ethical hacking fundamentals, intrusion detection, security checking, systems and configuration audit, networking, Linux and Windows, Python and AI-assisted development. My approach is to build small, test in controlled labs, document the evidence and state the limits plainly.
 
 I am not a senior software engineer, experienced AI engineer, professional penetration tester or expert. This profile shows learning in progress. Training is shown as learning, never as a passed certification, and demo or experimental work is labelled as such.
 
@@ -16,7 +16,7 @@ I am not a senior software engineer, experienced AI engineer, professional penet
 
 | Domain | Current position |
 |---|---|
-| **Cybersecurity & security research** | Fundamentals, ethical hacking and CEH learning; defensive security and SOC fundamentals in authorised labs |
+| **Cybersecurity, ethical hacking & audit** | Ethical hacking and CEH learning; security checking, systems and configuration audit, intrusion detection, alerts, logs and SOC fundamentals in authorised labs |
 | **Networking & infrastructure** | CCNA learning, TCP/IP, routing and switching concepts, troubleshooting; GNS3 is a learning interest, not yet demonstrated here |
 | **Operating systems & administration** | Linux and Windows administration, system configuration and command-line work |
 | **Programming & automation** | Python fundamentals, scripting, problem-solving, Git and GitHub |
@@ -26,7 +26,7 @@ Listing a domain does not mean it is mastered.
 
 ## Honest stack
 
-**Currently learning:** cybersecurity and ethical hacking fundamentals, CEH learning, CCNA learning, Linux and Windows administration, Python, API and GraphQL security, Git workflow.
+**Currently learning:** cybersecurity, ethical hacking fundamentals, security checking and systems audit, CEH learning, CCNA learning, Linux and Windows administration, Python, API and GraphQL security, Git workflow.
 
 **Practically exploring:** Kali Linux virtual labs, Suricata, controlled Nmap tests, iptables, rsyslog, Markdown technical documentation and AI-assisted building.
 
